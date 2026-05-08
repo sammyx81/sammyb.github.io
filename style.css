@@ -1,0 +1,16 @@
+body {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+}
+
+p {
+	font-size: 40px;
+}
+
+button {
+	font-size: 20px;
+	padding: 10px;
+}
